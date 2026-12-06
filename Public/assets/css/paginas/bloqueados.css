@@ -1,0 +1,98 @@
+:root {
+    --escamboo-vinho: #590b1c;
+    --escamboo-vinho-escuro: #3f060f;
+    --escamboo-fundo: #ded5c2;
+    --escamboo-card-bg: #fcf9f2;
+    --escamboo-ocre: #ba8238;
+    --escamboo-texto-escuro: #2b1f1d;
+    --escamboo-texto-muted: #73675a;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--escamboo-fundo);
+    color: var(--escamboo-texto-escuro);
+    min-height: 100vh;
+}
+
+.escamboo-container {
+    width: 94%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.escamboo-navbar {
+    background-color: var(--escamboo-vinho);
+    padding: 0.85rem 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.escamboo-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+}
+
+.escamboo-brand-mark {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    background-color: #ffffff;
+}
+
+.escamboo-logo {
+    font-weight: 800;
+    font-size: 2rem;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+    text-decoration: none;
+}
+
+.nav-avatar-mini {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffffff;
+}
+
+.card-custom {
+    background-color: var(--escamboo-card-bg);
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    border: none;
+    overflow: hidden;
+}
+
+.card-header-custom {
+    background-color: var(--escamboo-vinho);
+    color: #ffffff;
+    padding: 20px 28px;
+}
+
+.btn-principal {
+    background-color: var(--escamboo-vinho);
+    border-color: var(--escamboo-vinho);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 600;
+}
+
+.btn-principal:hover {
+    background-color: var(--escamboo-vinho-escuro);
+    color: #ffffff;
+}
+
+.avatar-user {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--escamboo-ocre);
+}
+

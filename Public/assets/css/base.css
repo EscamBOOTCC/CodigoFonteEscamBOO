@@ -1,0 +1,141 @@
+:root {
+    --escamboo-vinho: #590b1c;
+    --escamboo-vinho-escuro: #3f060f;
+    --escamboo-vinho-hover: #3d0511;
+    --escamboo-fundo: #ded5c2;
+    --escamboo-card-bg: #fcf9f2;
+    --escamboo-card-destaque: #f5eedf;
+    --escamboo-ocre: #ba8238;
+    --escamboo-ocre-escuro: #986524;
+    --escamboo-texto-escuro: #2b1f1d;
+    --escamboo-texto-muted: #73675a;
+    --escamboo-borda: #d1c5b0;
+    --escamboo-border: #e0d5c1;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
+    background-color: var(--escamboo-fundo);
+    color: var(--escamboo-texto-escuro);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.escamboo-container {
+    width: 94%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.escamboo-container--narrow {
+    max-width: 1100px;
+}
+
+.escamboo-navbar {
+    background-color: var(--escamboo-vinho);
+    padding: 0.85rem 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.escamboo-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+}
+
+.escamboo-brand-mark {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.escamboo-logo {
+    font-weight: 800;
+    font-size: 2rem;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+    text-decoration: none;
+}
+
+.escamboo-logo:hover {
+    color: #f7e6e8;
+}
+
+.navbar-brand img {
+    object-fit: contain;
+    vertical-align: middle;
+}
+
+.nav-avatar-mini {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffffff;
+    transition: transform 0.2s;
+}
+
+.nav-avatar-mini:hover {
+    transform: scale(1.05);
+}
+
+.main-content {
+    padding-top: 2rem;
+    padding-bottom: 3.5rem;
+}
+
+.nav-pills-escamboo {
+    background-color: #cbbeaa;
+    padding: 6px;
+    border-radius: 50px;
+    display: inline-flex;
+    gap: 8px;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-pills-escamboo .nav-link {
+    border-radius: 50px;
+    padding: 10px 24px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--escamboo-texto-escuro);
+    border: none;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s ease;
+}
+
+.nav-pills-escamboo .nav-link.active {
+    background-color: var(--escamboo-vinho);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(89, 11, 28, 0.35);
+}
+
+.nav-pills-escamboo .nav-link:hover:not(.active) {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.btn-principal {
+    background-color: var(--escamboo-vinho);
+    border-color: var(--escamboo-vinho);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 8px 24px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-principal:hover {
+    background-color: var(--escamboo-vinho-escuro);
+    border-color: var(--escamboo-vinho-escuro);
+    color: #ffffff;
+}

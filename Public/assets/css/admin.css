@@ -1,0 +1,498 @@
+body.pagina-admin,
+body.pagina-cadastro-trabalhador,
+body.pagina-editar-usuario {
+    font-family: 'Poppins', 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
+    min-height: 100vh;
+    color: #2b2b2b;
+}
+
+body.pagina-admin {
+    background-color: #D9CAB3;
+}
+
+body.pagina-cadastro-trabalhador {
+    background-color: #5E0B15 !important;
+    padding-bottom: 40px;
+}
+
+body.pagina-editar-usuario {
+    background-color: #615243 !important;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background-color: #580816;
+}
+
+.sidebar h4 {
+    color: #f1e9db;
+    font-weight: 700;
+    font-size: 38px;
+}
+
+body.pagina-dashboard .sidebar h4 {
+    font-weight: bolder;
+    font-size: 45px;
+}
+
+.sidebar a {
+    color: #e2d2be;
+    text-decoration: none;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #40050f;
+    color: #ffffff;
+}
+
+.dashboard-card {
+    border: none;
+    border-radius: 12px;
+    background-color: #f1e9db;
+    color: #3b080f;
+}
+
+.action-card {
+    border: none;
+    border-radius: 12px;
+    background-color: #f1e9db;
+    color: #3b080f;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.action-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-custom {
+    border: none;
+    border-radius: 16px;
+    background-color: #f1e9db;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+body.pagina-dashboard .card {
+    background-color: #f1e9db;
+    color: #3b080f;
+    border-radius: 12px !important;
+}
+
+body.pagina-dashboard .card-body h4,
+body.pagina-dashboard .card-body h5,
+body.pagina-dashboard .card-body h6 {
+    color: #580816;
+}
+
+body.pagina-dashboard .card-body .border {
+    border-color: #d1c4b2 !important;
+    background-color: #ffffff;
+    border-radius: 10px !important;
+}
+
+body.pagina-dashboard .card-body .text-muted,
+body.pagina-dashboard main > div .text-muted {
+    color: #6c5a4c !important;
+}
+
+body.pagina-dashboard .btn-dark {
+    background-color: #580816 !important;
+    border-color: #580816 !important;
+    color: #ffffff !important;
+    border-radius: 6px;
+}
+
+body.pagina-dashboard .btn-dark:hover {
+    background-color: #40050f !important;
+    border-color: #40050f !important;
+}
+
+body.pagina-dashboard .btn-outline-dark {
+    color: #580816 !important;
+    border-color: #580816 !important;
+    background-color: transparent !important;
+    border-radius: 6px;
+}
+
+body.pagina-dashboard .btn-outline-dark:hover {
+    background-color: #580816 !important;
+    color: #ffffff !important;
+}
+
+body.pagina-dashboard .badge.bg-dark {
+    background-color: #580816 !important;
+    border-radius: 20px;
+}
+
+.badge-status-0 {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.badge-status-1 {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.badge-status-2 {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-vinho {
+    background-color: #580816 !important;
+    border-color: #580816 !important;
+    color: #ffffff !important;
+    border-radius: 20px;
+}
+
+.btn-vinho:hover {
+    background-color: #40050f !important;
+    color: #ffffff !important;
+}
+
+.justificativa {
+    min-width: 240px;
+    max-width: 480px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+body.pagina-admin-lista .container {
+    max-width: 1100px;
+}
+
+.card-areas,
+.card-usuarios {
+    border: none;
+    border-radius: 24px;
+    background-color: #f3ede2;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+.cabecalho {
+    background-color: #550a16;
+    color: #ffffff;
+    padding: 22px 30px;
+    border-bottom: 2px solid #3f060f;
+}
+
+.cabecalho h1 {
+    font-size: 1.6rem;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.conteudo {
+    padding: 30px;
+}
+
+.formulario-cadastro {
+    background-color: #e2d7c5;
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 30px;
+}
+
+.formulario-cadastro h4 {
+    color: #550a16;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+body.pagina-admin-lista .table {
+    margin-bottom: 0;
+    vertical-align: middle;
+    background-color: transparent;
+}
+
+body.pagina-admin-lista .table thead th {
+    background-color: #e2d7c5;
+    color: #550a16;
+    font-weight: 700;
+    border-bottom: 2px solid #d1c1aa;
+    padding: 14px;
+}
+
+body.pagina-admin-lista .table tbody tr {
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid #e6dccb;
+}
+
+body.pagina-admin-lista .table tbody tr:hover {
+    background-color: #e9e0d1;
+}
+
+body.pagina-admin-lista .table td {
+    padding: 14px;
+}
+
+.tipo {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.tipo-trabalhador {
+    background-color: #c08733;
+    color: #ffffff;
+}
+
+.tipo-adm {
+    background-color: #550a16;
+    color: #ffffff;
+}
+
+.btn-editar {
+    background-color: #550a16;
+    border-color: #550a16;
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.btn-editar:hover {
+    background-color: #3f060f;
+    border-color: #3f060f;
+    color: #ffffff;
+}
+
+.btn-excluir {
+    background-color: #c08733;
+    border-color: #c08733;
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.btn-excluir:hover {
+    background-color: #a66f25;
+    border-color: #a66f25;
+    color: #ffffff;
+}
+
+body.pagina-usuarios .btn-excluir {
+    background-color: #8b2635;
+    border-color: #8b2635;
+}
+
+body.pagina-usuarios .btn-excluir:hover {
+    background-color: #6f1d2a;
+    border-color: #6f1d2a;
+}
+
+.btn-ativar {
+    background-color: #c08733;
+    border-color: #c08733;
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.btn-ativar:hover {
+    background-color: #a5712b;
+    border-color: #a5712b;
+    color: #ffffff;
+}
+
+body.pagina-admin-lista .btn-cancelar {
+    background-color: #6c6258;
+    border-color: #6c6258;
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 600;
+}
+
+body.pagina-admin-lista .btn-cancelar:hover {
+    background-color: #554d46;
+    border-color: #554d46;
+    color: #ffffff;
+}
+
+body.pagina-admin-lista .btn-voltar {
+    border: 2px solid #f3ede2;
+    color: #f3ede2;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+body.pagina-admin-lista .btn-voltar:hover {
+    background-color: #f3ede2;
+    color: #550a16;
+}
+
+.vazio {
+    text-align: center;
+    padding: 40px 20px;
+    color: #635343;
+}
+
+.vazio h5 {
+    color: #550a16;
+    font-weight: 700;
+}
+
+body.pagina-usuarios .badge.bg-success {
+    background-color: #5c8a5a !important;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 0.82rem;
+}
+
+body.pagina-usuarios .badge.bg-danger {
+    background-color: #8b2635 !important;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 0.82rem;
+}
+
+.cadastro-card {
+    width: calc(100% - 2rem);
+    max-width: 760px;
+}
+
+body.pagina-cadastro-trabalhador .cadastro-card {
+    margin-top: 1rem !important;
+}
+
+.pagina-formulario-admin .card {
+    border: none !important;
+    border-radius: 24px !important;
+    background-color: #f3ede2 !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25) !important;
+    overflow: hidden;
+}
+
+.pagina-formulario-admin .card-header {
+    background-color: #550a16 !important;
+    color: #ffffff !important;
+    padding: 20px 25px !important;
+    border-bottom: 2px solid #3f060f !important;
+}
+
+.pagina-formulario-admin .card-header h4 {
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.pagina-formulario-admin .card-body {
+    padding: 24px !important;
+}
+
+body.pagina-editar-usuario .card-body {
+    padding: 30px !important;
+}
+
+.pagina-formulario-admin h3,
+.pagina-formulario-admin .form-label {
+    color: #550a16;
+}
+
+.pagina-formulario-admin h3 {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.pagina-formulario-admin .form-label {
+    font-weight: 600;
+}
+
+.pagina-formulario-admin .form-control,
+.pagina-formulario-admin .form-select,
+body.pagina-admin-lista .form-control {
+    border: 1px solid #d1c1aa;
+    border-radius: 12px;
+    padding: 8px 12px;
+    background-color: #ffffff;
+}
+
+body.pagina-editar-usuario .form-control,
+body.pagina-editar-usuario .form-select,
+body.pagina-admin-lista .form-control {
+    padding: 10px 14px;
+}
+
+.pagina-formulario-admin .form-control:focus,
+.pagina-formulario-admin .form-select:focus,
+body.pagina-admin-lista .form-control:focus {
+    border-color: #550a16;
+    box-shadow: 0 0 0 0.2rem rgba(85, 10, 22, 0.15);
+}
+
+.pagina-formulario-admin .invalid-feedback {
+    font-size: 0.85rem;
+}
+
+.pagina-formulario-admin .text-danger {
+    color: #a00018 !important;
+}
+
+.pagina-formulario-admin .alert-danger,
+body.pagina-admin-lista .alert {
+    border: none;
+    border-radius: 15px;
+}
+
+.pagina-formulario-admin .btn-primary {
+    background-color: #550a16 !important;
+    border-color: #550a16 !important;
+    color: #ffffff !important;
+    border-radius: 20px !important;
+    padding: 8px 22px;
+    font-weight: 600;
+}
+
+.pagina-formulario-admin .btn-primary:hover {
+    background-color: #3f060f !important;
+    border-color: #3f060f !important;
+    color: #ffffff !important;
+}
+
+.pagina-formulario-admin .btn-outline-secondary {
+    border: 2px solid #550a16 !important;
+    color: #550a16 !important;
+    background-color: transparent !important;
+    border-radius: 20px !important;
+    padding: 7px 18px;
+    font-weight: 600;
+}
+
+.pagina-formulario-admin .btn-outline-secondary:hover {
+    background-color: #550a16 !important;
+    border-color: #550a16 !important;
+    color: #ffffff !important;
+}
+
+.pagina-formulario-admin .btn-secondary {
+    background-color: #c08733 !important;
+    border-color: #c08733 !important;
+    color: #ffffff !important;
+    border-radius: 20px !important;
+    padding: 8px 22px;
+    font-weight: 600;
+}
+
+.pagina-formulario-admin .btn-secondary:hover {
+    background-color: #a37025 !important;
+    border-color: #a37025 !important;
+}

@@ -1,0 +1,173 @@
+.card-acordo,
+.card-match-item {
+    background-color: var(--escamboo-card-bg);
+    border-radius: 24px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: all 0.25s ease;
+}
+
+.card-match-item {
+    border-radius: 22px;
+    transition: transform 0.2s ease;
+}
+
+.card-acordo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.card-match-item:hover {
+    transform: translateY(-2px);
+}
+
+.card-detalhes,
+.card-proposta {
+    background-color: var(--escamboo-card-bg);
+    border-radius: 28px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+    border: none;
+}
+
+.header-acordo {
+    background: linear-gradient(135deg, var(--escamboo-vinho) 0%, #3a050f 100%);
+    color: #ffffff;
+    padding: 28px 32px;
+}
+
+.card-header-destaque {
+    background: linear-gradient(135deg, var(--escamboo-vinho) 0%, #430612 100%);
+    color: #ffffff;
+    padding: 24px 30px;
+}
+
+.service-box-highlight {
+    background-color: #f2e9dc;
+    border-radius: 18px;
+    padding: 22px;
+    border-left: 6px solid var(--escamboo-vinho);
+}
+
+.box-servico-alvo {
+    background-color: #f2e9dc;
+    border-left: 5px solid var(--escamboo-vinho);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.exchange-box {
+    background-color: #f2e9dc;
+    border-radius: 14px;
+    padding: 14px 18px;
+}
+
+.contact-pill {
+    background-color: #ffffff;
+    border-radius: 50px;
+    padding: 10px 22px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--escamboo-texto-escuro);
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s;
+}
+
+.contact-pill:hover {
+    transform: translateY(-2px);
+    color: var(--escamboo-vinho);
+}
+
+.btn-concluir {
+    background-color: #198754;
+    color: #fff;
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 700;
+    border: none;
+    transition: all 0.2s;
+    box-shadow: 0 6px 18px rgba(25, 135, 84, 0.35);
+}
+
+.btn-concluir:hover {
+    background-color: #146c43;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-cancelar-acordo {
+    background-color: transparent;
+    color: #dc3545;
+    border: 2px solid #dc3545;
+    border-radius: 50px;
+    padding: 10px 26px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-cancelar-acordo:hover {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btn-enviar-match {
+    background-color: #198754;
+    color: #ffffff;
+    border-radius: 50px;
+    padding: 12px 32px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    border: none;
+    transition: all 0.25s ease;
+    box-shadow: 0 6px 18px rgba(25, 135, 84, 0.35);
+}
+
+.btn-enviar-match:hover {
+    background-color: #146c43;
+    transform: translateY(-2px);
+    color: #ffffff;
+    box-shadow: 0 8px 22px rgba(25, 135, 84, 0.45);
+}
+
+.btn-cancelar {
+    color: var(--escamboo-vinho);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 50px;
+    padding: 10px 24px;
+}
+
+.btn-aceitar {
+    background-color: #198754;
+    color: #fff;
+    border-radius: 50px;
+    padding: 8px 22px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-aceitar:hover {
+    background-color: #146c43;
+    color: #fff;
+}
+
+.btn-recusar {
+    background-color: #dc3545;
+    color: #fff;
+    border-radius: 50px;
+    padding: 8px 22px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-recusar:hover {
+    background-color: #b02a37;
+    color: #fff;
+}

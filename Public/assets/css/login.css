@@ -1,0 +1,509 @@
+:root {
+    --brand-wine: #5e0b15;
+    --brand-wine-dark: #3e060d;
+    --brand-wine-light: #7b121e;
+    --brand-gold: #ba8238;
+    --brand-gold-light: #d49544;
+    --bg-light: #f5ede2;
+    --card-light: #ffffff;
+    --text-dark: #2c221e;
+    --text-muted: #7d6f66;
+    --border-light: rgba(186, 130, 56, 0.22);
+    --input-bg-light: #fcfaf8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at 50% 15%, #fbf8f3 0%, #eee3d3 50%, #e2d2be 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 2.5rem 1rem;
+    position: relative;
+    overflow-x: hidden;
+    color: var(--text-dark);
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+.ambient-glow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        radial-gradient(circle at 18% 22%, rgba(186, 130, 56, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 82% 78%, rgba(94, 11, 21, 0.10) 0%, transparent 50%);
+    transition: opacity 0.4s ease;
+}
+
+.ambient-ghost {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 105px;
+    height: auto;
+    z-index: 1;
+    pointer-events: none;
+    user-select: none;
+    transform: translate3d(-200px, -200px, 0);
+    filter: drop-shadow(0 0 18px rgba(186, 130, 56, 0.45)) drop-shadow(0 10px 22px rgba(94, 11, 21, 0.2));
+    transition: filter 0.3s ease;
+    opacity: 0.88;
+}
+
+.ambient-ghost-sprite {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.login-wrapper {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.brand-external-header {
+    width: 100%;
+    margin-bottom: 1.75rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand-header-flex {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.25rem;
+    text-align: left;
+}
+
+.brand-mascot-container {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.main-mascot-img {
+    width: 95px;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 8px 18px rgba(94, 11, 21, 0.22)) drop-shadow(0 0 12px rgba(186, 130, 56, 0.3));
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease;
+    animation: mascotGentleHover 4s ease-in-out infinite alternate;
+}
+
+.brand-mascot-container:hover .main-mascot-img {
+    transform: scale(1.08) rotate(-4deg);
+    filter: drop-shadow(0 12px 24px rgba(186, 130, 56, 0.45));
+}
+
+.main-mascot-img.shy-bounce {
+    animation: shySquish 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes mascotGentleHover {
+    0% { transform: translateY(0px) rotate(0deg); }
+    100% { transform: translateY(-7px) rotate(2deg); }
+}
+
+@keyframes shySquish {
+    0% { transform: scale(1); }
+    35% { transform: scale(1.15, 0.9) rotate(-3deg); }
+    70% { transform: scale(0.95, 1.05) rotate(2deg); }
+    100% { transform: scale(1); }
+}
+
+.mascot-speech-bubble {
+    position: absolute;
+    top: -26px;
+    left: 50%;
+    transform: translateX(-50%) scale(0);
+    background: var(--brand-wine);
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    pointer-events: none;
+    opacity: 0;
+    transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s ease;
+    z-index: 20;
+}
+
+.mascot-speech-bubble.show {
+    transform: translateX(-50%) scale(1);
+    opacity: 1;
+}
+
+.brand-text-block {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: var(--brand-wine);
+    margin: 0;
+    line-height: 1.1;
+}
+
+.brand-title .brand-accent {
+    color: var(--brand-gold);
+    display: inline-block;
+}
+
+.brand-tagline {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin: 0.35rem 0 0;
+    font-weight: 500;
+    line-height: 1.35;
+    max-width: 280px;
+}
+
+@media (max-width: 480px) {
+    .brand-header-flex {
+        gap: 0.9rem;
+    }
+    .main-mascot-img {
+        width: 78px;
+    }
+    .brand-title {
+        font-size: 2.1rem;
+    }
+    .brand-tagline {
+        font-size: 0.76rem;
+        max-width: 220px;
+    }
+}
+
+.login-card {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    background: var(--card-light);
+    border: 1px solid var(--border-light);
+    border-radius: 28px;
+    box-shadow: 0 25px 60px rgba(94, 11, 21, 0.10), 0 8px 24px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+}
+
+.login-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, var(--brand-wine), var(--brand-gold), var(--brand-wine));
+}
+
+.login-card-body {
+    padding: 2.5rem 2.25rem 2.25rem;
+}
+
+@media (max-width: 576px) {
+    .login-card-body {
+        padding: 2rem 1.5rem 1.75rem;
+    }
+}
+
+.login-card-header {
+    margin-bottom: 1.75rem;
+    text-align: left;
+}
+
+.login-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--brand-wine);
+    margin: 0 0 0.3rem;
+    letter-spacing: -0.3px;
+}
+
+.login-subtitle {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.form-group-custom {
+    margin-bottom: 1.35rem;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #3b2e2a;
+    margin-bottom: 0.45rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.form-label i {
+    color: var(--brand-wine);
+    font-size: 1rem;
+}
+
+.form-control {
+    border-radius: 14px;
+    border: 1.5px solid #d9cbba;
+    padding: 0.72rem 1.05rem;
+    font-size: 0.95rem;
+    background-color: var(--input-bg-light);
+    color: var(--text-dark);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-control::placeholder {
+    color: #a39588;
+    font-size: 0.9rem;
+}
+
+.form-control:focus {
+    border-color: var(--brand-wine);
+    box-shadow: 0 0 0 0.25rem rgba(94, 11, 21, 0.16);
+    background-color: #ffffff;
+}
+
+.password-input-group {
+    position: relative;
+    display: flex;
+    width: 100%;
+}
+
+.password-input-group .form-control {
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    padding-right: 0.75rem;
+}
+
+.btn-toggle-password {
+    border-radius: 0 14px 14px 0 !important;
+    border: 1.5px solid #d9cbba;
+    border-left: none;
+    background-color: var(--input-bg-light);
+    color: #7d6f66;
+    padding: 0 1.05rem;
+    font-size: 1.15rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-toggle-password:hover {
+    background-color: #efe5d8;
+    color: var(--brand-wine);
+}
+
+.password-input-group:focus-within .btn-toggle-password {
+    border-color: var(--brand-wine);
+}
+
+.btn-login {
+    background: linear-gradient(135deg, var(--brand-wine) 0%, #7e121f 100%);
+    border: none;
+    color: #ffffff !important;
+    border-radius: 14px;
+    padding: 0.8rem 1.5rem;
+    font-weight: 700;
+    font-size: 1.02rem;
+    letter-spacing: 0.3px;
+    box-shadow: 0 8px 22px rgba(94, 11, 21, 0.32);
+    transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.btn-login:hover {
+    background: linear-gradient(135deg, #74111d 0%, #991a2a 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(94, 11, 21, 0.42);
+}
+
+.btn-login:active {
+    transform: translateY(0);
+    box-shadow: 0 5px 14px rgba(94, 11, 21, 0.3);
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 1.75rem;
+    padding-top: 1.35rem;
+    border-top: 1px solid rgba(186, 130, 56, 0.18);
+    font-size: 0.92rem;
+}
+
+.login-footer-text {
+    color: var(--text-muted);
+}
+
+.login-footer-link {
+    color: var(--brand-wine);
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-left: 0.35rem;
+    transition: all 0.2s ease;
+}
+
+.login-footer-link:hover {
+    color: var(--brand-wine-dark);
+    text-decoration: underline;
+    transform: translateX(2px);
+}
+
+:root[data-theme="dark"] body {
+    background: radial-gradient(circle at 50% 15%, #241c18 0%, #171310 50%, #0e0b09 100%) !important;
+    color: #f3ede4 !important;
+}
+
+:root[data-theme="dark"] .ambient-glow {
+    background:
+        radial-gradient(circle at 18% 22%, rgba(186, 130, 56, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 82% 78%, rgba(160, 25, 45, 0.14) 0%, transparent 50%);
+}
+
+:root[data-theme="dark"] .ambient-ghost {
+    filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.65)) drop-shadow(0 0 35px rgba(224, 163, 75, 0.45));
+    opacity: 0.92;
+}
+
+:root[data-theme="dark"] .main-mascot-img {
+    filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.55)) drop-shadow(0 0 26px rgba(186, 130, 56, 0.4));
+}
+
+:root[data-theme="dark"] .mascot-speech-bubble {
+    background: var(--brand-gold);
+    color: #1c1409;
+    box-shadow: 0 0 14px rgba(186, 130, 56, 0.6);
+}
+
+:root[data-theme="dark"] .brand-title {
+    color: #f7f0e7 !important;
+}
+
+:root[data-theme="dark"] .brand-title .brand-accent {
+    color: var(--brand-gold-light) !important;
+    text-shadow: 0 0 22px rgba(212, 149, 68, 0.45);
+}
+
+:root[data-theme="dark"] .brand-tagline {
+    color: #bfaea0 !important;
+}
+
+:root[data-theme="dark"] .login-card {
+    background: #251f1b !important;
+    border-color: #4a3e34 !important;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65), 0 0 35px rgba(186, 130, 56, 0.09) !important;
+}
+
+:root[data-theme="dark"] .login-card::before {
+    background: linear-gradient(90deg, #871624, var(--brand-gold-light), #871624);
+}
+
+:root[data-theme="dark"] .login-title {
+    color: #f7f0e7 !important;
+}
+
+:root[data-theme="dark"] .login-subtitle {
+    color: #a8988a !important;
+}
+
+:root[data-theme="dark"] .form-label {
+    color: #eddcd0 !important;
+}
+
+:root[data-theme="dark"] .form-label i {
+    color: var(--brand-gold-light) !important;
+}
+
+:root[data-theme="dark"] .form-control {
+    background-color: #1b1613 !important;
+    border-color: #55483c !important;
+    color: #f3ede4 !important;
+}
+
+:root[data-theme="dark"] .form-control::placeholder {
+    color: #8c7d72 !important;
+}
+
+:root[data-theme="dark"] .form-control:focus {
+    border-color: var(--brand-gold-light) !important;
+    box-shadow: 0 0 0 0.25rem rgba(212, 149, 68, 0.25) !important;
+    background-color: #201a16 !important;
+}
+
+:root[data-theme="dark"] .btn-toggle-password {
+    background-color: #1b1613 !important;
+    border-color: #55483c !important;
+    color: #bfaea0 !important;
+}
+
+:root[data-theme="dark"] .btn-toggle-password:hover {
+    background-color: #2c241e !important;
+    color: var(--brand-gold-light) !important;
+}
+
+:root[data-theme="dark"] .password-input-group:focus-within .btn-toggle-password {
+    border-color: var(--brand-gold-light) !important;
+}
+
+:root[data-theme="dark"] .btn-login {
+    background: linear-gradient(135deg, #7d1320 0%, #aa1e2f 100%) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 20px rgba(125, 19, 32, 0.35) !important;
+}
+
+:root[data-theme="dark"] .btn-login:hover {
+    background: linear-gradient(135deg, #991a2a 0%, #c4293d 100%) !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55), 0 0 25px rgba(196, 41, 61, 0.45) !important;
+}
+
+:root[data-theme="dark"] .login-footer {
+    border-top-color: #4a3e34 !important;
+}
+
+:root[data-theme="dark"] .login-footer-text {
+    color: #a8988a !important;
+}
+
+:root[data-theme="dark"] .login-footer-link {
+    color: var(--brand-gold-light) !important;
+}
+
+:root[data-theme="dark"] .login-footer-link:hover {
+    color: #ffd899 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .main-mascot-img {
+        animation: none !important;
+    }
+    .ambient-ghost {
+        display: none !important;
+    }
+}
